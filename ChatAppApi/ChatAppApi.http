@@ -1,0 +1,11 @@
+@ChatAppApi_HostAddress = http://localhost:5251
+
+GET {{ChatAppApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ChatAppApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
